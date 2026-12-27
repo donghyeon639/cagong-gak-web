@@ -1,0 +1,2 @@
+Tesseract Korean and English traineddata from https://github.com/tesseract-ocr/tessdata_fast (Apache 2.0, see core-license.txt).
+Distributed by @tesseract.js-data/eng and @tesseract.js-data/kor (MIT, Balearica).
